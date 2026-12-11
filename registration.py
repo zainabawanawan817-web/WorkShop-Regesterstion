@@ -8,8 +8,6 @@ def register(workshop):
     if workshop["registered"] >= workshop["capacity"]:
         return "Workshop full. Registration is closed."
     workshop["registered"] += 1
-<<<<<<< HEAD
-    # return registration_confirmation(workshop)
-=======
+
     return registration_confirmation(workshop)
->>>>>>> a465df00296ed0737cf9749cd70aef92ba23d37d
+
