@@ -1,2 +1,3 @@
 # WorkShop-Regesterstion
-A user can register in workshop.
+A user can see the remainig-seats.
+
