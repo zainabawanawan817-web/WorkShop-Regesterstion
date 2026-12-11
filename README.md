@@ -1,2 +1,3 @@
-# WorkShop-Regesterstion
-A user can register in workshop.
+# WorkShop is exit on q 
+
+A user can exit workshop.
