@@ -57,3 +57,13 @@ full workshop; the invalid choice is handled; the program exits normally.
 
 The detailed instructor and student instructions are in LAB_2_WALKTHROUGH.md
 in the root of the downloaded pack, outside this starter folder.
+# WorkShop is exit on q 
+
+A user can exit workshop.
+# WorkShop-Regesterstion
+A user can register in workshop.
+git
+======
+# user see the remaing seats
+A user can see the remainig-seats.
+
