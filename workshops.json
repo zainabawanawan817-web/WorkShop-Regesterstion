@@ -1,0 +1,5 @@
+[
+  {"id": 1, "title": "Introduction to Agile", "capacity": 30, "registered": 29},
+  {"id": 2, "title": "Git and GitHub Basics", "capacity": 30, "registered": 30},
+  {"id": 3, "title": "Web Development Workshop", "capacity": 30, "registered": 10}
+]
